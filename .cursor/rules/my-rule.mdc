@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+
+커맨드 명령어 실행할 때
+pwd로 현재 폴더 확인하고 가상환경 켜져있는지 보고
+안되어 있다면 "source .venv/Scripts/activate"
+로 가상환경 켜주세요

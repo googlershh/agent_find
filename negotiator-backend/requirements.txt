@@ -1,0 +1,7 @@
+a2a-sdk[http-server]
+python-dotenv
+uvicorn[standard]
+python-multipart
+aiofiles
+httpx
+
